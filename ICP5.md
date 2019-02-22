@@ -14,7 +14,7 @@ Number of classes = 3
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_ICP/blob/master/ICP5/Documentation/output.png)
 
-### **Retrain Inception Model final layer for traffic Dataset accuracy
+### **Retrain Inception Model final layer for traffic Dataset accuracy**
 
 ![](https://github.com/neerajpadarthi/CS5542_Big_Data_Analytics_Applications_ICP/blob/master/ICP5/Documentation/bottlenecks.png)
 
