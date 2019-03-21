@@ -1,7 +1,6 @@
-### ``Image Caption Generator.``
 ### ``Name : Neeraj Padarthi``
 ### ``Class ID: 20``
-### ``LAB: 2``
+### ``ICP : 8``
 
 # Objective
 
